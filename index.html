@@ -1408,7 +1408,7 @@
               type="url"
               id="webhookUrlInput"
               class="webhook-input"
-              placeholder="วาง Web App URL (.../exec) ของ Google Sheets ส่วนกลางของ Admin ที่นี่"
+              placeholder="https://script.google.com/macros/s/AKfycbzOZAUqGRVEjY8i8aIGXElc-AXaEm9qp0TyJGBmhAZ1_xxhg2XMrsASRqn7YX6OuUo8vQ/exec"
               oninput="handleAdminWebhookChange()"
             >
             <span class="webhook-status" id="webhookSyncStatus">รวบรวมข้อมูลเข้าตารางส่วนกลางของ Admin</span>
@@ -1450,7 +1450,7 @@
 
   <script>
     // ลิงก์ Google Sheets ส่วนกลางของ Admin (สามารถวาง URL .../exec ลงในตัวแปรนี้โดยตรงเพื่อให้ผู้ร่วมงานทุกคนส่งข้อมูลเข้าชีทกลางของ Admin เดียวกันทันที)
-    const CENTRAL_ADMIN_SHEETS_URL = '';
+    const CENTRAL_ADMIN_SHEETS_URL = 'https://script.google.com/macros/s/AKfycbzOZAUqGRVEjY8i8aIGXElc-AXaEm9qp0TyJGBmhAZ1_xxhg2XMrsASRqn7YX6OuUo8vQ/exec';
 
     // Application State (starts empty)
     let activeCategory = 'travel';
